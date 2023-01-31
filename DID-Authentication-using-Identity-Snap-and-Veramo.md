@@ -2,6 +2,8 @@ There are many ways one could use DIDs and more specifically, Verifiable Credent
 
 The following is an example of how a website could implement Sign Up and Login features whereby the users have total control over their DIDs. This provides a unique use case of a decentralized login mechanism. Note that there are many other ways to do this and this is just one way the DID auth could work:
 
+![DID Auth using Identity Snap jpg](https://user-images.githubusercontent.com/2739378/215871666-5deebd12-8f7e-4704-bc14-5bdc5c1cdebe.jpg)
+
 # How the Signup works
 1. The user clicks on Sign Up button on the example website
 2. The website interacts with the backend API server to generate a Verifiable Credential with some data within it(such as the user's name, username, etc. This can be any arbitrary data the Company A wants to put in the Verifiable Credential they issue using their DID private key)
