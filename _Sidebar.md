@@ -1,0 +1,1 @@
+* [FAQ on Metamask Snaps](https://github.com/tuum-tech/identity-snap/wiki/FAQ-on-Metamask-Snaps)
