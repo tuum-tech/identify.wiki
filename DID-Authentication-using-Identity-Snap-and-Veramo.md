@@ -23,4 +23,4 @@ If you would like to see an example project implementing this exact DID auth mec
     - Main repo: https://github.com/tuum-tech/identity-snap/tree/v0.3.3/packages/site
     - Login Page code: https://github.com/tuum-tech/identity-snap/blob/v0.3.3/packages/site/src/pages/login.tsx
     - Available on http://localhost:8000/login
-- Example Backend API server that uses Veramo agent to issue verifiable credentials automatically: https://github.com/tuum-tech/identity-backend/tree/v0.3.3
+- Example Backend API server that uses Veramo agent to issue verifiable credentials automatically: https://github.com/tuum-tech/identity-backend/tree/v0.3.0
