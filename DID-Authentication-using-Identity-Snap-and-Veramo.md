@@ -20,7 +20,7 @@ The following is an example of how a website could implement Sign Up and Login f
 
 If you would like to see an example project implementing this exact DID auth mechanism, check out the following repos:
 - Example Site that integrates with Identity Snap: 
-    - Main repo: https://github.com/tuum-tech/identity-snap/tree/v0.3.0/packages/site
-    - Login Page code: https://github.com/tuum-tech/identity-snap/blob/v0.3.0/packages/site/src/pages/login.tsx
+    - Main repo: https://github.com/tuum-tech/identity-snap/tree/v0.3.3/packages/site
+    - Login Page code: https://github.com/tuum-tech/identity-snap/blob/v0.3.3/packages/site/src/pages/login.tsx
     - Available on http://localhost:8000/login
-- Example Backend API server that uses Veramo agent to issue verifiable credentials automatically: https://github.com/tuum-tech/identity-backend/tree/v0.3.0
+- Example Backend API server that uses Veramo agent to issue verifiable credentials automatically: https://github.com/tuum-tech/identity-backend/tree/v0.3.3
