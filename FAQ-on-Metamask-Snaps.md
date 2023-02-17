@@ -15,8 +15,8 @@ To learn more about Snaps, visit https://docs.metamask.io/guide/snaps.html
 * Custom UI in MetaMask using a defined set of components
 
 # How to install the Identity Snap?
-1. To get started, make sure you have [MetaMask Flask](https://metamask.io/flask/) first and then install the [Identity snap](https://www.npmjs.com/package/@tuum-tech/identity-snap) from the npm registry. Note that as of now, v0.3.3 is the most stable version so we recommend you use this in your application
-2. Connect with Metamask Flask and accept the connection in MetaMask(Note that you cannot install snaps directly. You would need to enable this in your app. To learn more about how you can do this in your own app, look at an [example site code](https://github.com/tuum-tech/identity-snap/tree/v0.3.3/packages/site) that has the Identity Snap installation functionality.
+1. To get started, make sure you have [MetaMask Flask](https://metamask.io/flask/) first and then install the [Identity snap](https://www.npmjs.com/package/@tuum-tech/identity-snap) from the npm registry. Note that as of now, v0.4.0 is the most stable version so we recommend you use this in your application
+2. Connect with Metamask Flask and accept the connection in MetaMask(Note that you cannot install snaps directly. You would need to enable this in your app. To learn more about how you can do this in your own app, look at an [example site code](https://github.com/tuum-tech/identity-snap/tree/v0.4.0/packages/site) that has the Identity Snap installation functionality.
 3. Approve and install the Identity snap
 4. Check out this [demo video](https://drive.google.com/file/d/1f4XohrbkGVYKzlE0ccG983YIZCxES4eC/view?usp=sharing) that showcases how a website can integrate with Identity Snap and expose various functionalities such as creating DID, resolving DID, creating Verifiable Credentials and creating Verifiable Presentations and much more.
 
