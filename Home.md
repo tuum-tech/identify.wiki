@@ -4,4 +4,4 @@ This repository contains code for Identity Snap that offers various features suc
 
 MetaMask Snaps is a system that allows anyone to safely expand the capabilities of MetaMask. A snap is a program that we run in an isolated environment that can customize the wallet experience.
 
-To interact with Identity Snap, you will need to install [MetaMask Flask](https://metamask.io/flask/), a canary distribution for developers that provides access to upcoming features.
+To interact with Identity Snap, you will need to install [MetaMask Flask - version 10.25.0 or higher](https://metamask.io/flask/), a canary distribution for developers that provides access to upcoming features.
