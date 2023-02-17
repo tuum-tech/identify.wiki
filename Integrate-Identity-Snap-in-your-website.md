@@ -102,14 +102,13 @@ We have a very simple snap API exposed that basically displays some message on M
 Let's see how we can interact with the "hello" API of the Identity Snap
 ```
 export const sendHello = async () => {
+  const defaultSnapOrigin = `npm:@tuum-tech/identity-snap`;
   await window.ethereum.request({
-    method: 'wallet_invokeSnap',
-    params: [
-      defaultSnapOrigin,
-      {
-        method: 'hello',
-      },
-    ],
+    method: `wallet_snap_${defaultSnapOrigin}`,
+    params: {
+      method: 'hello',
+      params: {},
+    },
   });
 };
 ```
@@ -117,7 +116,7 @@ where `defaultSnapOrigin` can be one of the following:
 1. `npm:@tuum-tech/identity-snap`: This is what you'll have most of the time if you are going to be integrating with the Identity Snap version that's on the npm registry.
 2. `local:http://localhost:8080`: If you're running the Identity Snap locally on your development environment via [Identity Snap Local Environment](https://github.com/tuum-tech/identity-snap/tree/v0.4.0), the snap APIs are exposed on localhost:8080. Note that you would only use this if you're actively making some changes to the Identity Snap code locally otherwise, you'll be interacting with the Identity Snap npm package directly.
 
-On the above `sendHello` method, we can see that it's invoking the `wallet_invokeSnap` method of Metamask. What this does is invoke the `hello` API of our Identity Snap. Identity Snap has implemented how to handle this API including what arguments to take(if any). Refer to https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/snap/src/index.ts for more info on how this API is exposed via the Identity Snap. Also, refer to [Metamask Snap JSON-RPC API methods](https://docs.metamask.io/guide/snaps-rpc-api.html#table-of-contents) for more on how you can invoke other Metamask snap methods. 
+On the above `sendHello` method, we can see that it's invoking the `wallet_snap_*` method of Metamask. What this does is invoke the `hello` API of our Identity Snap. Identity Snap has implemented how to handle this API including what arguments to take(if any). Refer to https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/snap/src/index.ts for more info on how this API is exposed via the Identity Snap. Also, refer to [Metamask Snap JSON-RPC API methods](https://docs.metamask.io/guide/snaps-rpc-api.html#table-of-contents) for more on how you can invoke other Metamask snap methods. 
 
 Then, all we need to do now is to handle the `hello` snap API request on our frontend:
 ```
@@ -159,6 +158,7 @@ We have various examples on the example website where the website integrates wit
 * `deleteAllVCs`: Delete all the VCs from the snap
 * `getVP`: Create a Verifiable Presentation(VP) from a Verifiable Credential(VC)
 * `verifyVP`: Verify a Verifiable Presentation. This checks whether the DID is a legitimate DID URL based on the did method specification and verifies whether the verifiable presentation is also legitimate
+* `getHederaAccountId`: Retreive a hedera account ID associated with the currently connected Metamask account
 
 This is an ever-evolving list of APIs that are exposed via Identity Snap. In the future, we plan to support more sophisticated APIs related to various DID operations to make it easier for developers to integrate the snap capabilities onto their applications.
 
