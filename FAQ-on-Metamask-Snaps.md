@@ -27,7 +27,7 @@ DID is not directly compatible with MetaMask. The Identity snap allows you to ma
 Snaps are only available on the developer preview version of MetaMask, called MetaMask Flask. Snaps will be released within the generally available version of MetaMask later this year 
 
 # Can I see my Verifiable Credentials directly in MetaMask Flask?
-No, the Identity Snap does not modify any UI within MetaMask Flask. To interact with the snap and perform actions you need to go through a dapp. We have built a dedicated dapp that you can access [here](https://github.com/tuum-tech/identity-snap/tree/v0.3.3/packages/site) to view your Verifiable Credentials here.
+No, the Identity Snap does not modify any UI within MetaMask Flask. To interact with the snap and perform actions you need to go through a dapp. We have built a dedicated dapp that you can access [here](https://github.com/tuum-tech/identity-snap/tree/v0.4.0/packages/site) to view your Verifiable Credentials here.
 
 # I have MetaMask installed, why can’t I install the Identity snap?
 For now, snaps can only be installed in MetaMask Flask. You can’t run MetaMask and MetaMask Flask at the same time so you need to uninstall your Metamask plugin and install only Metamask Flask so there is no conflict. Please use a different browser profile or a different browser to install Flask. 
