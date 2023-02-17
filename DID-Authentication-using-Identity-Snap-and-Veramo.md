@@ -14,7 +14,7 @@ The following is an example of how a website could implement Sign Up and Login f
 5. The user clicks on Login button on the example website
 6. The website calls the "getVCs" API of Identity Snap to retrieve all the VCs that are in the user's snap storage within Metamask
 7. The website displays the list of user VCs from which the user needs to select which VC to use to login to the website
-8. After the user chooses the VC to login with, the website calls the "createVP" API of Identity Snap to generate a Verifiable Presentation out of the VC the user chose
+8. After the user chooses the VC to login with, the website calls the "createVP" API of Identity Snap to generate a Verifiable Presentation out of the VC the user chose. Developers may choose to add a "challenge" when calling this snap API for additional security.
 9. The website sends the VP to the backend API server where a method to verify VP will be called to ensure the VP and VC are legitimate and signed by Company A's DID and that the VP does belong to the user
 10. The backend API server sends a message to the website saying everything was verified successfully and log the user into the website
 
