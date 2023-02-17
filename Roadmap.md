@@ -3,7 +3,7 @@
 - [x] Development of Core DID Functionalities - Generate, Issue and Verify Methods for DIDs and Verifiable Credentials
 - [x] Support configuring Hedera account using private key and accountId via an API
 - [x] Support snap features for Hedera
-- [ ] Support snap features for other EVM chains such as Ethereum, Binance, Goerli, Polygon, etc
+- [x] Support snap features for other EVM chains such as Ethereum, Binance, Goerli, Polygon, etc
 - [ ] Sync Verifiable Credentials between devices and browsers using Google Drive storage
 - [ ] Support configuring Hedera account using private key from within Metamask and/or snap dialog box
 - [ ] Support configuring Hedera account using mnemonics from within Metamask and activating the account by user sending some HBAR to the wallet
