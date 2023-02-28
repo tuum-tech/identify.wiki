@@ -147,18 +147,35 @@ Again, you can check out the full code at https://github.com/tuum-tech/identity-
 
 # Integrate with other APIs exposed by Identity Snap
 We have various examples on the example website where the website integrates with each and every APIs exposed by the Identity Snap such as:
-* `getCurrentDIDMethod`: Get the current DID method to use. We only support "did:pkh" method but we will be able to support multiple did methods in the future with Identity Snap such as "did:ethr", "did:key", "did:hedera" and much more.
+
+** snap related APIs**
+* `togglePopups`: Toggles the dialog box confirmation on Metamask(enable/disable)
+
+**did related APIs**
+* `getAvailableMethods`: Gets all the available did methods that can be used(eg. did:pkh, did:ethr, did:key, etc). We only support "did:pkh" method at the moment but we will be able to support multiple did methods in the future with Identity Snap such as "did:ethr", "did:key", "did:hedera" and much more.
+* `getCurrentDIDMethod`: Get the current DID method to use. We only support "did:pkh" method at the moment but we will be able to support multiple did methods in the future with Identity Snap such as "did:ethr", "did:key", "did:hedera" and much more.
 * `getDID`: Get the current DID of the user
 * `resolveDID`: Resolve the DID and return a DID document
+* `switchMethod.ts`: Switches the did method to use. We only support "did:pkh" method at the moment but we will be able to support multiple did methods in the future with Identity Snap such as "did:ethr", "did:key", "did:hedera" and much more.
+
+** verifiable credential(vc) related APIs**
+* `createVC`: Create a self-proclaimed Verifiable Credential using the user's private key. Note that often times, VCs for the users are generated on the backend server and passed back to the frontend to be stored on Metamask snap later
 * `getSpecificVC`: Get a specific Verifiable Credential(stored on the snap) of the user by filtering through the query passed
 * `getAllVCs`: Get all the Verifiable Credentials of the user that are stored on the snap
-* `createVC`: Create a self-proclaimed Verifiable Credential using the user's private key. Note that often times, VCs for the users are generated on the backend server and passed back to the frontend to be stored on Metamask snap later
 * `verifyVC`: Verify a Verifiable Credential. This checks whether the DID is a legitimate DID URL based on the did method specification and verifies whether the verifiable credential is also legitimate
 * `removeVC`: Remove one or more VCs from the snap
 * `deleteAllVCs`: Delete all the VCs from the snap
-* `getVP`: Create a Verifiable Presentation(VP) from a Verifiable Credential(VC)
+* `createVP`: Create a Verifiable Presentation(VP) from a Verifiable Credential(VC)
 * `verifyVP`: Verify a Verifiable Presentation. This checks whether the DID is a legitimate DID URL based on the did method specification and verifies whether the verifiable presentation is also legitimate
-* `getHederaAccountId`: Retreive a hedera account ID associated with the currently connected Metamask account
+* `syncGoogleVCs`: Syncs the Verifiable Credentials(VCs) between Metamask snap and Google drive account(if previously configured using `configureGoogleAccount` snap API)
+* `getSupportedProofFormat`: Gets the supported proof formats within a Verifiable Credential(eg. jwt, lds, EthereumEip712Signature2021, etc)
+
+** hedera related APIs**
+* `connectHederaAccount`: Connect to a hedera account using ECDSA private key and hedera account Id(eg. 0.0.15140)
+* `getHederaAccountId`: Retrieve a hedera account ID associated with the currently connected Metamask account
+
+** google drive related APIs**
+* `configureGoogleAccount`: Configure Google Account by saving the google access token which will be used to sync Verifiable Credentials(VCs) between Metamask snap and Google Drive using the `syncGoogleVCs` snap API
 
 This is an ever-evolving list of APIs that are exposed via Identity Snap. In the future, we plan to support more sophisticated APIs related to various DID operations to make it easier for developers to integrate the snap capabilities onto their applications.
 
