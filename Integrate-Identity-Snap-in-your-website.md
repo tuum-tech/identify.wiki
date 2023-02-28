@@ -1,11 +1,11 @@
 Since Identity Snap lives within Metamask itself, users won't be able to directly interact with the Snap so it has to be integrated on a website first and users interact with the snap through the website UI. As such, the first step is to integrate the Identity Snap and this article talks about how developers can do that along with integrating a simple "Hello World" feature of the Snap.
 
-We have built an example website that does exactly this at https://github.com/tuum-tech/identity-snap/tree/v0.4.0/packages/site so feel free to check it out for more details.
+We have built an example website that does exactly this at https://github.com/tuum-tech/identity-snap/tree/v0.5.0/packages/site so feel free to check it out for more details.
 
 # Add @tuum-tech/identity-snap to package.json
-```npm install @tuum-tech/identity-snap@0.4.0```
+```npm install @tuum-tech/identity-snap@0.5.0```
 or 
-```yarn add @tuum-tech/identity-snap@0.4.0```
+```yarn add @tuum-tech/identity-snap@0.5.0```
 
 # Add the install flask button on your website(OPTIONAL)
 Note that you can choose to do this for the users to make it easier for users to automatically install Metamask Flask but it's entirely up to you how you want to handle this. This is totally optional but we still recommend this for a great user experience.
@@ -31,9 +31,9 @@ const app = () => {
   )
 }
 ```
-* Check out code snippet for [MetamaskContext](https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/site/src/hooks/MetamaskContext.tsx) to learn about how to interact with Metamask state.
-* Check out code snippet for [SnapUtils](https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/site/src/utils/snap.ts) to learn about how to interact with the Identity Snap from your website.
-* Check out code snippet for the [main page](https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/site/src/pages/index.tsx) to look at how to enable the installation of Metamask Flask and the Identity Snap.
+* Check out code snippet for [MetamaskContext](https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/site/src/hooks/MetamaskContext.tsx) to learn about how to interact with Metamask state.
+* Check out code snippet for [SnapUtils](https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/site/src/utils/snap.ts) to learn about how to interact with the Identity Snap from your website.
+* Check out code snippet for the [main page](https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/site/src/pages/index.tsx) to look at how to enable the installation of Metamask Flask and the Identity Snap.
 
 # Add the Connect to Identity Snap button on your website
 Note that before users can interact with the Identity Snap, it needs to first be installed on the Metamask itself so you can have a button on your website that lets users do exactly this.
@@ -97,7 +97,7 @@ const app = () => {
 ```
 
 # Integrate with the "Hello World" API of the Identity Snap
-We have a very simple snap API exposed that basically displays some message on Metamask confirmation box to demonstrate how a website can easily integrate with the Snap. You can check out all the Identity Snap APIs that you can integrate with at https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/snap/src/index.ts
+We have a very simple snap API exposed that basically displays some message on Metamask confirmation box to demonstrate how a website can easily integrate with the Snap. You can check out all the Identity Snap APIs that you can integrate with at https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/snap/src/index.ts
 
 Let's see how we can interact with the "hello" API of the Identity Snap
 ```
@@ -114,9 +114,9 @@ export const sendHello = async () => {
 ```
 where `defaultSnapOrigin` can be one of the following:
 1. `npm:@tuum-tech/identity-snap`: This is what you'll have most of the time if you are going to be integrating with the Identity Snap version that's on the npm registry.
-2. `local:http://localhost:8080`: If you're running the Identity Snap locally on your development environment via [Identity Snap Local Environment](https://github.com/tuum-tech/identity-snap/tree/v0.4.0), the snap APIs are exposed on localhost:8080. Note that you would only use this if you're actively making some changes to the Identity Snap code locally otherwise, you'll be interacting with the Identity Snap npm package directly.
+2. `local:http://localhost:8080`: If you're running the Identity Snap locally on your development environment via [Identity Snap Local Environment](https://github.com/tuum-tech/identity-snap/tree/v0.5.0), the snap APIs are exposed on localhost:8080. Note that you would only use this if you're actively making some changes to the Identity Snap code locally otherwise, you'll be interacting with the Identity Snap npm package directly.
 
-On the above `sendHello` method, we can see that it's invoking the `wallet_snap_*` method of Metamask. What this does is invoke the `hello` API of our Identity Snap. Identity Snap has implemented how to handle this API including what arguments to take(if any). Refer to https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/snap/src/index.ts for more info on how this API is exposed via the Identity Snap. Also, refer to [Metamask Snap JSON-RPC API methods](https://docs.metamask.io/guide/snaps-rpc-api.html#table-of-contents) for more on how you can invoke other Metamask snap methods. 
+On the above `sendHello` method, we can see that it's invoking the `wallet_snap_*` method of Metamask. What this does is invoke the `hello` API of our Identity Snap. Identity Snap has implemented how to handle this API including what arguments to take(if any). Refer to https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/snap/src/index.ts for more info on how this API is exposed via the Identity Snap. Also, refer to [Metamask Snap JSON-RPC API methods](https://docs.metamask.io/guide/snaps-rpc-api.html#table-of-contents) for more on how you can invoke other Metamask snap methods. 
 
 Then, all we need to do now is to handle the `hello` snap API request on our frontend:
 ```
@@ -143,7 +143,7 @@ Then, all we need to do now is to handle the `hello` snap API request on our fro
     }}
   />
 ```
-Again, you can check out the full code at https://github.com/tuum-tech/identity-snap/blob/v0.4.0/packages/site/src/pages/index.tsx
+Again, you can check out the full code at https://github.com/tuum-tech/identity-snap/blob/v0.5.0/packages/site/src/pages/index.tsx
 
 # Integrate with other APIs exposed by Identity Snap
 We have various examples on the example website where the website integrates with each and every APIs exposed by the Identity Snap such as:
