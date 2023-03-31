@@ -6,7 +6,7 @@
 - [x] Support snap features for other EVM chains such as Ethereum, Binance, Goerli, Polygon, etc
 - [x] Sync Verifiable Credentials between devices and browsers using Google Drive storage
 - [x] Support connecting to Hedera account using private key from within Metamask and/or snap dialog box
-- [ ] Support connecting to Hedera account using mnemonics from within Metamask and activating the account by user sending some HBAR to the wallet
+- [x] Support connecting to Hedera account using mnemonics from within Metamask and activating the account by user sending some HBAR to the wallet
 - [ ] Support selective disclosure when requesting VC from the user. This will make it so that the user only sends in the information that is required by the application rather than their entire data
 
 # Example website
